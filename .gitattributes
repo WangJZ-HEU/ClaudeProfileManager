@@ -1,0 +1,13 @@
+# 默认按文本处理（仓库内规范化为 LF）
+* text=auto
+
+# 二进制资源 —— 禁止任何转换
+*.ico binary
+*.exe binary
+*.png binary
+*.jpg binary
+*.zip binary
+
+# 注意：*.ps1 与 *.iss 必须以「UTF-8 with BOM」保存，
+# 否则 Windows PowerShell 5.1 / Inno Setup 读中文会乱码。
+# Git 不会移除 BOM；请确保你的编辑器保存时保留 BOM。
